@@ -1,17 +1,16 @@
 import pymongo
-
 myclient=pymongo.MongoClient("mongodb://localhost:27017")
 mydb=myclient["mydatabase"]
 mycol=mydb["customers"]
 
 mylist=[
-    { "name": "Amy", "address": "Apple st 652"},
-  { "name": "Hannah", "address": "Mountain 21"},
-  { "name": "Michael", "address": "Valley 345"},
-  { "name": "Sandy", "address": "Ocean blvd 2"},
-  { "name": "Betty", "address": "Green Grass 1"},
-  { "name": "Richard", "address": "Sky st 331"},
-  { "name": "Susan", "address": "One way 98"}
+  {"name":"rohn","address":"baroda"},
+  {"name":"peter","address":"surat"},
+  {"name":"john","address":"chennai"},
+  {"name":"Sandy","address":"Ocean"},
+  {"name":"Betty","address":"bhuj"},
+  {"name":"Richard","address":"keral"},
+  {"name":"Susan","address":"ahemdabad"}
 ]
 
 x=mycol.insert_many(mylist)
